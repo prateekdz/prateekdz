@@ -1,14 +1,12 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=080B12&amp;height=260&amp;text=Prateek%20Dwivedi&amp;fontColor=F8FAFC&amp;fontSize=64&amp;fontAlignY=42&amp;desc=Software%20Engineer%20and%20Full-Stack%20Developer&amp;descSize=20&amp;descAlignY=68" width="100%" alt="Prateek Dwivedi, Software Engineer and Full-Stack Developer" />
- 
-<h3>Hi, I’m Prateek, a software developer passionate about engineering meaningful digital experiences, building scalable applications and exploring modern technologies.</h3>
+<img src="./assets/header.svg" width="100%" alt="Prateek Dwivedi, Full-Stack Software Engineer. I build web apps from the interface all the way to the cloud." />
  
 <p>
-<a href="https://prateekdz.github.io/Prateekd/">Portfolio</a> &emsp;
-<a href="https://www.linkedin.com/in/prateekdz/">LinkedIn</a> &emsp;
-<a href="https://github.com/prateekdz">GitHub</a> &emsp;
-<a href="mailto:pdwivedi0120@gmail.com">Email</a>
+<a href="https://prateekdz.github.io/Prateekd/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&amp;logo=codepen&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/prateekdz/"><img src="https://img.shields.io/badge/LinkedIn-101725?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/prateekdz"><img src="https://img.shields.io/badge/GitHub-101725?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<a href="mailto:pdwivedi0120@gmail.com"><img src="https://img.shields.io/badge/Email-101725?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
  
 </div>
