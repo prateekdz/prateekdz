@@ -1,131 +1,202 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-# ✦ PRATEEK DWIVEDI
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F19&height=35&section=header" width="100%" />
 
-### Full-Stack Developer · Software Engineer · Cloud & DevOps Enthusiast
+<br/>
 
-Building digital experiences through clean code, thoughtful design, and modern technology.
+<a href="https://github.com/prateekdz">
+<img src="https://img.shields.io/badge/PRATEEK%20DWIVEDI-0B0F19?style=flat&logoColor=white" />
+</a>
 
-\<br/>
+<br/>
 
-\<a href="[https://www.linkedin.com/in/prateekdz/](https://www.linkedin.com/in/prateekdz/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/prateekdz](https://github.com/prateekdz)">   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://prateekdz.github.io/Prateekd/](https://prateekdz.github.io/Prateekd/)">   \<img src="[https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="mailto\:pdwivedi0120\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+# PRATEEK DWIVEDI
 
-\<br/>\<br/>
+### Software Engineer · Full-Stack Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer;React.js+%7C+Node.js+%7C+Express.js;Java+%7C+Spring+Boot+%7C+REST+APIs;Exploring+AWS+%7C+Docker+%7C+Kubernetes;Turning+Ideas+Into+Digital+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Web+Developer;React.js+%7C+Node.js+%7C+Express.js;Java+%7C+Spring+Boot+%7C+REST+APIs;Exploring+AWS+%7C+Docker+%7C+Kubernetes;Turning+Ideas+Into+Digital+Products)" alt="Typing SVG" />
+Building thoughtful digital experiences through engineering, design and technology.
 
-\<br/>
+<br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:0F172A&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,50:172554,100:0F172A\&height=2\&section=header)" />
+<a href="https://www.linkedin.com/in/prateekdz/">LinkedIn</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/prateekdz">GitHub</a>
+&nbsp; / &nbsp;
+<a href="https://prateekdz.github.io/Prateekd/">Portfolio</a>
+&nbsp; / &nbsp;
+<a href="mailto:pdwivedi0120@gmail.com">Email</a>
 
-\</div>
+<br/><br/>
 
-## ◈ About Me
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=550&lines=Engineering+ideas+into+reality.;Building+scalable+web+applications.;Exploring+cloud+and+DevOps." />
 
-```yaml
-name: Prateek Dwivedi
-role: Full-Stack Developer
-interests:
-  - Web Development
-  - Software Engineering
-  - Cloud & DevOps
-  - UI/UX Design
-currently_exploring:
-  - AWS
-  - Docker & Kubernetes
-  - Jenkins & CI/CD
-  - Terraform & Infrastructure Automation
-```
+<br/><br/>
 
-I'm a developer passionate about building scalable web applications and solving real-world problems through technology.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1E293B&height=1&section=header" width="100%" />
 
-- ⚡ Developing full-stack applications using React.js, Node.js and Express.js.
-- 🧩 Building REST APIs, authentication systems and role-based applications.
-- 🎨 Creating responsive interfaces with modern UI/UX principles.
-- ☁️ Exploring cloud infrastructure, containerization and CI/CD automation.
-- 🔍 Interested in software architecture, performance optimization and clean code.
-- 🌱 Always learning, experimenting and building something new.
+</div>
 
-\<br/>
+## 01 / ABOUT
 
-## ◈ Tech Stack & Tools
+I'm a software developer focused on building modern, scalable and user-centric applications.
 
-### Frontend
+My work revolves around full-stack development, backend engineering, API design and cloud technologies. I enjoy understanding how products work from the inside out — from designing interfaces to building the systems that power them.
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,vite)" />
-\</p>
+- **Development:** React.js, Node.js, Express.js and Java.
+- **Engineering:** REST APIs, authentication, database design and integration.
+- **Infrastructure:** AWS, Docker, Kubernetes and CI/CD.
+- **Interests:** Software architecture, performance and product development.
 
-### Backend & Database
+<br/>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,mysql)" />
-\</p>
+## 02 / TECHNOLOGIES
 
-### Cloud, DevOps & Development Tools
+**Frontend**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,github,git,linux,bash,vscode](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,github,git,linux,bash,vscode)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,vite" />
 
-\<br/>
+**Backend & Database**
 
-## ◈ Featured Projects
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,mongodb,mysql" />
 
-\<table> \<tr> \<td width="50%"> \<h3>✦ Connectify\</h3> \<p>A full-stack social platform focused on connecting people through an interactive web experience.\</p> \<p> \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)" /> \</p> \<a href="[https://connectify-omega-dun.vercel.app/](https://connectify-omega-dun.vercel.app/)">↗ Live Demo\</a> \</td> \<td width="50%"> \<h3>✦ Care-Yaar\</h3> \<p>An elder-support marketplace concept connecting families with trusted local helpers for everyday assistance.\</p> \<p> \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)" /> \</p> \<a href="[https://care-yaar.vercel.app/](https://care-yaar.vercel.app/)">↗ Live Website\</a> \</td> \</tr> \<tr> \<td width="50%"> \<h3>✦ Blog Application\</h3> \<p>A full-stack blogging application with backend integration and cloud-native deployment experiments.\</p> \<p> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" /> \</p> \<a href="[https://github.com/prateekdz/Blog-Application](https://github.com/prateekdz/Blog-Application)">↗ View Repository\</a> \</td> \<td width="50%"> \<h3>✦ Zerodha Clone\</h3> \<p>A trading platform interface recreation focused on frontend development and responsive user experience.\</p> \<p> \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" /> \<img src="[https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)" /> \</p> \<a href="[https://github.com/prateekdz?tab=repositories](https://github.com/prateekdz?tab=repositories)">↗ Explore Repositories\</a> \</td> \</tr> \</table>
+**Cloud & DevOps**
 
-\<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,linux,git,github" />
 
-## ◈ GitHub Analytics
+<br/>
 
-\<div align="center">
+## 03 / SELECTED WORK
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=prateekdz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&rank_icon=github](https://github-readme-stats.vercel.app/api?username=prateekdz\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&rank_icon=github)" />
+A selection of projects exploring application development, product engineering and infrastructure.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdz\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<br/>\<br/>
+### 01. Connectify
 
-\<img width="85%" src="[https://github-readme-streak-stats.herokuapp.com/?user=prateekdz&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=prateekdz\&theme=tokyonight\&hide_border=true\&background=0D1117)" />
+A social platform designed around seamless user interaction and modern full-stack development.
 
-\</div>
+**Technologies**
 
-\<br/>
+React.js · Node.js · Express.js
 
-## ◈ Contribution Activity
+[VIEW LIVE PROJECT ↗](https://connectify-omega-dun.vercel.app/)
 
-\<div align="center">
+</td>
+<td width="50%" valign="top">
 
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=prateekdz&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=prateekdz\&bg_color=0D1117\&color=38BDF8\&line=8B5CF6\&point=FFFFFF\&area=true\&hide_border=true)" />
+### 02. Care-Yaar
 
-\<br/>\<br/>
+An elder-support marketplace connecting families with trusted local helpers for everyday assistance.
 
-\<img src="[https://github.com/prateekdz/prateekdz/blob/output/github-contribution-grid-snake.gif](https://github.com/prateekdz/prateekdz/blob/output/github-contribution-grid-snake.gif)" width="100%" alt="Contribution Snake Animation" />
+**Technologies**
 
-\</div>
+React.js · Express.js · MongoDB
 
-\<br/>
+[VIEW LIVE PROJECT ↗](https://care-yaar.vercel.app/)
 
-## ◈ Beyond Coding
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-\<div align="center">
+### 03. Blog Application
 
-|  ♟ Chess | 📸 Photography |  🌍 Travel  | 📚 Self Growth |
-| :------: | :------------: | :---------: | :------------: |
-| Strategy |   Creativity   | Exploration |    Learning    |
+A full-stack blogging application with an emphasis on deployment, containerization and CI/CD engineering.
 
-\<br/>
+**Technologies**
 
-*"Great things are built one commit at a time."*
+JavaScript · Docker · AWS · Kubernetes
 
-\<br/>
+[VIEW SOURCE CODE ↗](https://github.com/prateekdz/Blog-Application)
 
-\<a href="mailto\:pdwivedi0120\@gmail.com">   \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Build%20Something%20Together-Contact%20Me-38BDF8?style=for-the-badge&logo=maildotru&logoColor=white" /> \</a>
+</td>
+<td width="50%" valign="top">
 
-\<br/>\<br/>
+### 04. Zerodha Clone
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:172554,100:0F172A\&height=100\&section=footer)" />
+A trading platform interface recreation focused on responsive frontend development and user experience.
 
-\<sub>Designed with passion by Prateek Dwivedi · © 2026\</sub>
+**Technologies**
 
-\</div>
+React.js · JavaScript · CSS
+
+[EXPLORE PROJECTS ↗](https://github.com/prateekdz?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 04 / ENGINEERING & LEARNING
+
+Currently investing time in strengthening my knowledge of:
+
+| Area | Focus |
+|---|---|
+| Cloud | AWS infrastructure and services |
+| Containers | Docker and Kubernetes |
+| CI/CD | Jenkins and GitHub Actions |
+| Infrastructure as Code | Terraform |
+| Backend | Java, Spring Boot and REST APIs |
+| Engineering | Scalable architecture and automation |
+
+<br/>
+
+## 05 / GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prateekdz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prateekdz&layout=compact&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=prateekdz&hide_border=true&background=0D1117&stroke=1E293B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C9D1D9&dates=64748B" />
+
+</div>
+
+<br/>
+
+## 06 / BEYOND THE SCREEN
+
+Technology is only one part of what inspires me.
+
+I'm interested in entrepreneurship, photography, travelling, chess and continuous self-development.
+
+I enjoy exploring new places, learning new perspectives and turning ideas into meaningful projects.
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1E293B&height=1&section=header" width="100%" />
+
+<br/>
+
+### HAVE A PROJECT IN MIND?
+
+Let's connect and build something meaningful.
+
+<br/>
+
+<a href="mailto:pdwivedi0120@gmail.com">
+<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-60A5FA?style=for-the-badge&logo=gmail&logoColor=0B0F19" />
+</a>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/prateekdz/">LinkedIn</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/prateekdz">GitHub</a>
+&nbsp; · &nbsp;
+<a href="mailto:pdwivedi0120@gmail.com">Email</a>
+
+<br/><br/>
+
+<sub>Designed & developed by Prateek Dwivedi · 2026</sub>
+
+</div>
