@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img">
+<title>Prateek Dwivedi, Full-Stack Software Engineer</title>
+<defs>
+<radialGradient id="g" cx="0.78" cy="0.45" r="0.6">
+<stop offset="0" stop-color="#2563EB" stop-opacity="0.45"/>
+<stop offset="1" stop-color="#080B12" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect x="1" y="1" width="958" height="418" rx="20" fill="#080B12"/>
+<rect x="1" y="1" width="958" height="418" rx="20" fill="url(#g)" stroke="#2B3A55" stroke-width="1.5"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="54" y="142" font-size="86" font-weight="800" fill="#F8FAFC" letter-spacing="-2">Prateek</text>
+<text x="54" y="232" font-size="86" font-weight="800" fill="#60A5FA" letter-spacing="-2">Dwivedi</text>
+<text x="58" y="290" font-size="28" font-weight="600" fill="#F8FAFC">Full-Stack Software Engineer</text>
+<text x="58" y="334" font-size="21" fill="#94A3B8">I build web apps from the interface</text>
+<text x="58" y="364" font-size="21" fill="#94A3B8">all the way to the cloud.</text>
+<path d="M530 312L660 270L790 312L660 354Z" fill="#101725" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.5"/>
+<path d="M790 312H814" stroke="#60A5FA" stroke-opacity="0.6"/>
+<text x="822" y="310" font-size="19" font-weight="700" fill="#F8FAFC">Cloud</text>
+<text x="822" y="331" font-size="12.5" fill="#94A3B8">AWS, Docker</text>
+<path d="M530 244L660 202L790 244L660 286Z" fill="#142038" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.5"/>
+<path d="M790 244H814" stroke="#60A5FA" stroke-opacity="0.6"/>
+<text x="822" y="242" font-size="19" font-weight="700" fill="#F8FAFC">Data</text>
+<text x="822" y="263" font-size="12.5" fill="#94A3B8">MongoDB, MySQL</text>
+<path d="M530 176L660 134L790 176L660 218Z" fill="#1A2F55" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.5"/>
+<path d="M790 176H814" stroke="#60A5FA" stroke-opacity="0.6"/>
+<text x="822" y="174" font-size="19" font-weight="700" fill="#F8FAFC">API</text>
+<text x="822" y="195" font-size="12.5" fill="#94A3B8">Node, Express</text>
+<path d="M530 108L660 66L790 108L660 150Z" fill="#2563EB" stroke="#60A5FA" stroke-opacity="0.7" stroke-width="1.5"/>
+<path d="M790 108H814" stroke="#60A5FA" stroke-opacity="0.6"/>
+<text x="822" y="106" font-size="19" font-weight="700" fill="#F8FAFC">Interface</text>
+<text x="822" y="127" font-size="12.5" fill="#94A3B8">React</text>
+</g>
+</svg>
